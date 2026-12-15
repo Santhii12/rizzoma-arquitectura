@@ -246,6 +246,8 @@ export const projects: Project[] = [
   {
     slug: 'casa-patio-horizonte',
     title: 'Casa Patio Horizonte',
+    authorLabel: 'Proyecto',
+    authorCredit: 'BIO ARCHITECTS SAS',
     category: 'Diseño arquitectónico',
     year: '2025',
     location: 'San Vicente de Ferrer',
@@ -346,6 +348,8 @@ export const projects: Project[] = [
   {
     slug: 'casa-el-umbral',
     title: 'Casa El Umbral',
+    authorLabel: 'Proyecto',
+    authorCredit: 'BIO ARCHITECTS SAS',
     category: 'Interiorismo',
     year: '2026',
     location: 'San Vicente de Ferrer',
@@ -431,6 +435,8 @@ export const projects: Project[] = [
   {
     slug: 'casa-el-santuario',
     title: 'Casa El Santuario',
+    authorLabel: 'Proyecto',
+    authorCredit: 'BIO ARCHITECTS SAS',
     category: 'Diseño arquitectónico',
     year: '2025',
     location: 'El Santuario',
@@ -539,6 +545,8 @@ export const projects: Project[] = [
   {
     slug: 'casa-oquedad',
     title: 'Casa Oquedad',
+    authorLabel: 'Proyecto',
+    authorCredit: 'BIO ARCHITECTS SAS',
     category: 'Diseño arquitectónico',
     year: '2025',
     location: 'San Vicente de Ferrer',
