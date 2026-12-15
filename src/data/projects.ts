@@ -31,6 +31,7 @@ export type Project = {
   summary?: string;
   authorLabel?: string;
   authorCredit?: string;
+  rizzomaDirection?: string;
   contractingOffice?: string;
   openingCategory?: string;
   discipline?: string;
@@ -248,6 +249,7 @@ export const projects: Project[] = [
     title: 'Casa Patio Horizonte',
     authorLabel: 'Proyecto',
     authorCredit: 'BIO ARCHITECTS SAS',
+    rizzomaDirection: 'Juan José Quintero Tobón / Rizzoma',
     category: 'Diseño arquitectónico',
     year: '2025',
     location: 'San Vicente de Ferrer',
@@ -350,6 +352,7 @@ export const projects: Project[] = [
     title: 'Casa El Umbral',
     authorLabel: 'Proyecto',
     authorCredit: 'BIO ARCHITECTS SAS',
+    rizzomaDirection: 'Juan José Quintero Tobón / Rizzoma',
     category: 'Interiorismo',
     year: '2026',
     location: 'San Vicente de Ferrer',
@@ -437,6 +440,7 @@ export const projects: Project[] = [
     title: 'Casa El Santuario',
     authorLabel: 'Proyecto',
     authorCredit: 'BIO ARCHITECTS SAS',
+    rizzomaDirection: 'Juan José Quintero Tobón / Rizzoma',
     category: 'Diseño arquitectónico',
     year: '2025',
     location: 'El Santuario',
@@ -547,6 +551,7 @@ export const projects: Project[] = [
     title: 'Casa Oquedad',
     authorLabel: 'Proyecto',
     authorCredit: 'BIO ARCHITECTS SAS',
+    rizzomaDirection: 'Juan José Quintero Tobón / Rizzoma',
     category: 'Diseño arquitectónico',
     year: '2025',
     location: 'San Vicente de Ferrer',
